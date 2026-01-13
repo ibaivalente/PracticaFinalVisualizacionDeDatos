@@ -55,7 +55,7 @@ if pagina == "Inicio":
         
     2. Si quieres ver más información acerca de los datos, puedes poner el ratón encima de cada elemento para leer sus etiquetas
         
-    3. A veces, las visualizaciones pueden tardar en cargar o pueden aparecer pegadas a un extremo de la pantalla. Para solucionar esto, selecciona alguna otra opción en el desplegable y vuelve al caso que querías explorar para verlo en pantalla completa. Además, puede ocurrir que la página se muestre centrada y sin ocupar todo el ancho de la página. Recomendamos abrir el proyecto en una pantalla grande y recargar la página.
+    3. A veces, las visualizaciones pueden tardar en cargar o pueden aparecer pegadas a un extremo de la pantalla. Para solucionar esto, selecciona alguna otra opción en el desplegable y vuelve al caso que querías explorar para verlo en pantalla completa. Además, puede ocurrir que la página se muestre centrada y sin ocupar todo el ancho de la página. Recomendamos abrir el proyecto en una pantalla grande y recargar la página
 
     **Nota metodológica:**
 
